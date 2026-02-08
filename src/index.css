@@ -1,0 +1,196 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0) rotate(0deg);
+      opacity: 0.3;
+    }
+    50% {
+      transform: translateY(-20px) rotate(10deg);
+      opacity: 0.6;
+    }
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeOut {
+    from {
+      opacity: 1;
+      transform: scale(1);
+    }
+    to {
+      opacity: 0;
+      transform: scale(0.5);
+    }
+  }
+
+  @keyframes hugLeft {
+    0% {
+      transform: translateX(0);
+    }
+    50% {
+      transform: translateX(30px);
+    }
+    100% {
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes hugRight {
+    0% {
+      transform: translateX(0);
+    }
+    50% {
+      transform: translateX(-30px);
+    }
+    100% {
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes hugWrap {
+    0%, 100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.1);
+    }
+  }
+
+  @keyframes heartBurst {
+    0% {
+      opacity: 1;
+      transform: scale(0);
+    }
+    50% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+      transform: scale(1.5);
+    }
+  }
+
+  @keyframes heartTravelLeft {
+    0% {
+      transform: translateX(-100px);
+      opacity: 1;
+    }
+    100% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+
+  @keyframes heartTravelRight {
+    0% {
+      transform: translateX(100px);
+      opacity: 1;
+    }
+    100% {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+
+  @keyframes heartGlow {
+    0%, 100% {
+      transform: scale(1);
+      filter: drop-shadow(0 0 10px rgba(244, 63, 94, 0.5));
+    }
+    50% {
+      transform: scale(1.2);
+      filter: drop-shadow(0 0 30px rgba(244, 63, 94, 0.8));
+    }
+  }
+
+  @keyframes heartbeat {
+    0%, 100% {
+      transform: scale(1);
+    }
+    25% {
+      transform: scale(1.1);
+    }
+    50% {
+      transform: scale(1);
+    }
+    75% {
+      transform: scale(1.05);
+    }
+  }
+
+  @keyframes floatUp {
+    0% {
+      transform: translateY(0) rotate(0deg);
+      opacity: 1;
+    }
+    100% {
+      transform: translateY(-100vh) rotate(360deg);
+      opacity: 0;
+    }
+  }
+
+  .animate-float {
+    animation: float 5s ease-in-out infinite;
+  }
+
+  .animate-fadeIn {
+    animation: fadeIn 0.5s ease-out forwards;
+  }
+
+  .animate-fadeOut {
+    animation: fadeOut 1s ease-out forwards;
+  }
+
+  .animate-hugLeft {
+    animation: hugLeft 1.5s ease-in-out infinite;
+  }
+
+  .animate-hugRight {
+    animation: hugRight 1.5s ease-in-out infinite;
+  }
+
+  .animate-hugWrap {
+    animation: hugWrap 1s ease-in-out infinite;
+  }
+
+  .animate-heartBurst {
+    animation: heartBurst 1.5s ease-out forwards;
+  }
+
+  .animate-heartTravelLeft {
+    animation: heartTravelLeft 2s ease-in-out forwards;
+  }
+
+  .animate-heartTravelRight {
+    animation: heartTravelRight 2s ease-in-out forwards;
+  }
+
+  .animate-heartGlow {
+    animation: heartGlow 2s ease-in-out infinite;
+  }
+
+  .animate-heartbeat {
+    animation: heartbeat 1.5s ease-in-out infinite;
+  }
+
+  .animate-floatUp {
+    animation: floatUp 3s ease-out forwards;
+  }
+}
+
+body {
+  overflow-x: hidden;
+}
